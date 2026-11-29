@@ -1,0 +1,26 @@
+site_name: local-seo-check
+site_description: A free command line tool that checks a local business website for local SEO basics, including LocalBusiness schema, NAP consistency, UK postcode, click-to-call, contact page, opening hours and geo.
+site_author: DigitalCave
+site_url: https://local-seo-check.readthedocs.io/
+repo_url: https://github.com/digitalcaveuk/local-seo-check
+repo_name: digitalcaveuk/local-seo-check
+edit_uri: blob/main/docs/
+copyright: local-seo-check is MIT licensed. Built and maintained by DigitalCave.
+theme:
+  name: readthedocs
+  highlightjs: true
+  hljs_languages:
+    - yaml
+    - bash
+    - json
+nav:
+  - Home: index.md
+  - Install: install.md
+  - Usage: usage.md
+  - Checks: checks.md
+  - About: about.md
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - tables
