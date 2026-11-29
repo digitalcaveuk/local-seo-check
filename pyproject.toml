@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-seo-check"
+dynamic = ["version"]
+description = "Check a local business website for local SEO basics: LocalBusiness schema, NAP consistency, UK postcode, click-to-call, contact page, opening hours, geo and the town in the title."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "DigitalCave (Rocky V)" }]
+requires-python = ">=3.8"
+keywords = ["seo", "local-seo", "schema", "json-ld", "localbusiness", "nap", "audit", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP :: Site Management",
+]
+
+[project.urls]
+Homepage = "https://digitalcave.uk/tools"
+Documentation = "https://local-seo-check.readthedocs.io"
+Source = "https://github.com/digitalcaveuk/local-seo-check"
+Issues = "https://github.com/digitalcaveuk/local-seo-check/issues"
+
+[project.scripts]
+local-seo-check = "local_seo_check.cli:main"
+
+[tool.setuptools]
+packages = ["local_seo_check"]
+
+[tool.setuptools.dynamic]
+version = { attr = "local_seo_check.__version__" }
